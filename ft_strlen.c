@@ -32,4 +32,6 @@ size_t	ft_strlen(const char *s)
 Qué hace: calcula la longitud de un string, sin contar el '\0'.
 
 Qué devuelve: esa longitud, como size_t.
+
+Nota: ft_strlen() no cuenta '\0'.
 */
